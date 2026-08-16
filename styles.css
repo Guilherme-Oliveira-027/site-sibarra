@@ -287,20 +287,42 @@ img {
   line-height: 1.8;
 }
 
+#sobre-nos {
+  background: linear-gradient(180deg, rgba(209, 169, 93, 0.08), rgba(255, 255, 255, 0.1));
+}
+
+#sobre-nos .eyebrow {
+  background: rgba(13, 59, 102, 0.06);
+  border-color: rgba(13, 59, 102, 0.12);
+  color: var(--primary-dark);
+}
+
 .text-panel {
-  max-width: 800px;
+  max-width: 900px;
   margin: 0 auto;
-  background: var(--white);
-  border-radius: 24px;
+  background: linear-gradient(135deg, #fffdf9 0%, #ffffff 48%, #f8f1e2 100%);
+  border-radius: 26px;
   box-shadow: var(--shadow);
-  padding: 30px 36px;
+  padding: 32px 38px;
+  border: 1px solid rgba(13, 59, 102, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.text-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 6px;
+  background: linear-gradient(180deg, var(--gold), var(--primary));
 }
 
 .text-panel p {
   margin: 0;
-  font-size: 1.1rem;
+  font-size: 1.08rem;
   line-height: 2;
   color: var(--text);
+  text-align: justify;
 }
 
 .schedule-list {

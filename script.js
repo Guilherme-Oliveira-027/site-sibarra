@@ -14,7 +14,10 @@ const events = {
   '2026-08-07': [{time: '', title: 'Semana de Oração (término)'}],
   '2026-08-08': [{time: '05:50', title: 'Café / Devocional / Comunhão'}],
   '2026-08-09': [{time: '09:00', title: 'EBD dos Jovens - Leninha'}],
-  '2026-08-16': [{time: '09:00', title: 'EBD dos Jovens - Jeffinho'}],
+  '2026-08-16': [
+    {time: '09:00', title: 'EBD dos Jovens - Jeffinho'},
+    {time: '', title: '16/08 - Dia do Jovem Batista'}
+  ],
   '2026-08-23': [{time: '08:00', title: 'Café compartilhado'}, {time: '09:00', title: 'EBD dos Jovens - Amanda'}],
   '2026-08-29': [{time: '19:00', title: 'Culto dos Jovens'}, {time: '', title: 'Pós-culto com pizza'}],
   '2026-08-30': [{time: '09:00', title: 'EBD dos Jovens - Jhonata'}]
@@ -81,7 +84,10 @@ const eventosAgosto = {
   '2026-08-07': [{ title: 'Semana de Oração (término)', time: '' }],
   '2026-08-08': [{ title: 'Café / Devocional / Comunhão', time: '05:50' }],
   '2026-08-09': [{ title: 'EBD dos Jovens - Leninha', time: '09:00' }],
-  '2026-08-16': [{ title: 'EBD dos Jovens - Jeffinho', time: '09:00' }],
+  '2026-08-16': [
+    { title: 'EBD dos Jovens - Jeffinho', time: '09:00' },
+    { title: '16/08 - Dia do Jovem Batista', time: '' },
+  ],
   '2026-08-23': [
     { title: 'Café compartilhado', time: '08:00' },
     { title: 'EBD dos Jovens - Amanda', time: '09:00' },
