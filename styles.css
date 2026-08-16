@@ -251,40 +251,93 @@ img {
 }
 
 .music-grid,
-.members-grid {
+.members-grid,
+.leadership-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(220px, 1fr));
   gap: 24px;
+  align-items: stretch;
+}
+
+.leadership-grid {
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  margin-top: 24px;
+  gap: 22px;
+  align-items: stretch;
 }
 
 .music-card,
-.member-box {
+.member-box,
+.leadership-box {
   background: var(--white);
   border-radius: 22px;
   padding: 24px 20px;
   box-shadow: var(--shadow);
   border: 1px solid rgba(13, 59, 102, 0.06);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.leadership-box {
+  position: relative;
+  padding-top: 22px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: flex-start;
 }
 
 .music-card h4,
-.member-box h4 {
+.member-box h4,
+.leadership-box h4 {
   margin-top: 0;
   margin-bottom: 16px;
   font-size: 1.3rem;
   color: var(--primary-dark);
 }
 
-.music-card ul {
+.leadership-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--gold-soft), rgba(13, 59, 102, 0.08));
+  color: var(--primary-dark);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  border: 1px solid rgba(13, 59, 102, 0.08);
+}
+
+.music-card ul,
+.member-list {
   margin: 0;
   padding-left: 18px;
   color: var(--text);
   line-height: 2;
 }
 
-.member-box p {
+.member-box p,
+.leadership-box li {
   margin: 0;
   color: var(--muted);
   line-height: 1.8;
+}
+
+.member-box p + p,
+.leadership-box li + li {
+  margin-top: 6px;
+}
+
+.member-list {
+  padding-left: 20px;
+}
+
+.member-list li {
+  list-style: disc;
+  padding-left: 2px;
 }
 
 #sobre-nos {
@@ -500,6 +553,10 @@ img {
     grid-template-columns: 1fr 1fr;
   }
 
+  .leadership-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
   .hero-content {
     grid-template-columns: 1fr;
   }
@@ -533,6 +590,7 @@ img {
 
   .music-grid,
   .members-grid,
+  .leadership-grid,
   .contact-wrap {
     grid-template-columns: 1fr;
   }
